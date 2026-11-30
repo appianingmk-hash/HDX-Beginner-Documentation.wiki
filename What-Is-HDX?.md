@@ -44,36 +44,16 @@ HDX accepts three types of data.
 | The people affected and their needs | Needs assessments and displacement |
 | The response | Who is doing what and where, and funding |
 
-Documents that are not related to the data, such as reports and graphics, belong on ReliefWeb and not on HDX.
-
-### How organizations share data
-
-An organization chooses one of three ways to share a dataset.
-
-| Sharing option | Who can see the dataset | Can you download it from HDX? |
-|---|---|---|
-| Public | Anyone who visits HDX can see the data and the metadata | Yes |
-| HDX Connect (by request) | Anyone who visits HDX can see the metadata | No. The organization shares the data directly with approved users |
-| Private | Only members of the organization, when they are logged in | Yes, for logged-in members only |
-
-### When you need an account
-
-You need an HDX account for some actions. If you are not logged in, HDX asks you to log in or sign up before you can contact a data contributor or request by-request data. You can sign up for notifications with only your email address.
-
 ## Example
 
 This is an example of a dataset on HDX. Its title is "Philippines - Age and Gender Structures (2015-2030)". The organization WorldPop published it.
-
-The dataset page shows this information:
 
 | Item | Value on the page |
 |---|---|
 | Location | Philippines |
 | Time period | 01 January 2015 to 01 January 2030 |
 | Expected update frequency | Every year |
-| Files | Two GeoTIFF files, with sizes of 3.3 GB and 89.9 MB |
-
-Each file has a Download button. The file size is shown next to it.
+| Files | Two GeoTIFF files, each with a Download button |
 
 ![Screenshot of the dataset page "Philippines - Age and Gender Structures (2015-2030)" with the list of files](add-image-link-here)
 
