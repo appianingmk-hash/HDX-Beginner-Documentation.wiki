@@ -49,7 +49,7 @@ For more definitions, see the [HDX Glossary](https://docs.humdata.org/about/glos
 1. The dataset has its own page. The page shows a description of the data and the metadata.
 2. The title shows the location, Kenya, and the topic, food prices.
 3. The organization that published the dataset is WFP, the World Food Programme.
-4. Under "Data and Resources", you see the resources in the dataset. Each resource shows its format, its name and its description.
+4. Under "Data and resources", you see two resources. Both are CSV files. One is named "Kenya - Food Prices" and the other is named "Kenya - Markets".
 5. You click the Download button next to a resource to save its file.
 
 A dataset is made up of one or more resources.
