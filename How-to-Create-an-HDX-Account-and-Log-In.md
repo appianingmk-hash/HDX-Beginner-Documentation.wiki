@@ -13,25 +13,25 @@ You can search and download public data on HDX without an account. You need an a
 
 1. On the HDX home page at https://data.humdata.org, click **Log in** in the top right corner.
 
-   ![Screenshot of the HDX home page. A marker 1 points to the Log in button in the top right corner of the green header.](add-image-link-here)
+   ![Screenshot of the HDX home page. A marker 1 points to the Log in button in the top right corner of the green header.](https://github.com/appianingmk-hash/HDX-Beginner-Documentation/blob/d16b9fe4a542bcb1189248a24b16640f609c2c84/project_images/step%201Screenshot%202026-12-01%20at%2012.41.51.png)
 
    *Figure 1. The Log in button on the HDX home page.*
 
 2. On the Log in page, click **Sign up** below the form.
 
-   ![Screenshot of the HDX Log in page. The form has the fields Username or Email and Password. A marker 2 points to the Sign up link below the form.](add-image-link-here)
+   ![Screenshot of the HDX Log in page. The form has the fields Username or Email and Password. A marker 2 points to the Sign up link below the form.](https://github.com/appianingmk-hash/HDX-Beginner-Documentation/blob/d16b9fe4a542bcb1189248a24b16640f609c2c84/project_images/step%201Screenshot%202026-12-01%20at%2012.44.55.png)
 
    *Figure 2. The Sign up link on the Log in page.*
 
 3. On the page "Choose the way you want to use the Humanitarian Data Exchange", click **Sign up** in the card "Create an HDX Account".
 
-   ![Screenshot of the page Choose the way you want to use the Humanitarian Data Exchange. Three cards are shown: Search and download data, Create an HDX Account, and Share data. A marker 3 points to the Sign up button in the Create an HDX Account card.](add-image-link-here)
+   ![Screenshot of the page Choose the way you want to use the Humanitarian Data Exchange. Three cards are shown: Search and download data, Create an HDX Account, and Share data. A marker 3 points to the Sign up button in the Create an HDX Account card.](https://github.com/appianingmk-hash/HDX-Beginner-Documentation/blob/d16b9fe4a542bcb1189248a24b16640f609c2c84/project_images/step%201Screenshot%202026-12-01%20at%2012.48.50.png)
 
    *Figure 3. The Sign up button in the "Create an HDX Account" card.*
 
 4. In the field **What is your name?**, type your name.
 
-   ![Screenshot of the HDX sign-up form, step 1 of 3, Personal details. Markers 4 to 13 point to the fields and buttons of the form, from the name field to the Next button.](add-image-link-here)
+   ![Screenshot of the HDX sign-up form, step 1 of 3, Personal details. Markers 4 to 13 point to the fields and buttons of the form, from the name field to the Next button.](https://github.com/appianingmk-hash/HDX-Beginner-Documentation/blob/d16b9fe4a542bcb1189248a24b16640f609c2c84/project_images/step%201Screenshot%202026-12-01%20at%2012.51.27.png)
 
    *Figure 4. The sign-up form.*
 
@@ -58,7 +58,7 @@ You can search and download public data on HDX without an account. You need an a
 
     HDX shows the page "Verify your email address". HDX sends an email to the address that you entered.
 
-    ![Screenshot of the Verify your email address page. The page says that HDX sent an email to the address, and to check the spam or junk folder if the email does not arrive.](add-image-link-here)
+    ![Screenshot of the Verify your email address page. The page says that HDX sent an email to the address, and to check the spam or junk folder if the email does not arrive.](https://github.com/appianingmk-hash/HDX-Beginner-Documentation/blob/d16b9fe4a542bcb1189248a24b16640f609c2c84/project_images/step%201Screenshot%202026-12-01%20at%2013.06.38.png)
 
     *Figure 5. The page "Verify your email address".*
 
