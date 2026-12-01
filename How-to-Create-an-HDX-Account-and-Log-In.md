@@ -65,7 +65,7 @@ You can search and download public data on HDX without an account. You need an a
 14. Open the email from HDX. Follow the instructions in the email to verify your email address. If you do not see the email, check your spam or junk folder.
 15. On the page that says that your HDX account has been created, click **Next**.
 
-    ![Screenshot of the page that says that the HDX account has been created. All three steps, Personal details, Verify email and Account created, are marked as done. A marker 15 points to the Next button.](add-image-link-here)
+    ![Screenshot of the page that says that the HDX account has been created. All three steps, Personal details, Verify email and Account created, are marked as done. A marker 15 points to the Next button.](https://github.com/appianingmk-hash/HDX-Beginner-Documentation/blob/48da40c1ff1ecb3312b7cba7940e896a27d3dd48/project_images/step%201Screenshot%202026-12-01%20at%2013.09.25step%20.png)
 
     *Figure 6. The page that confirms the new account.*
 
@@ -83,7 +83,7 @@ If you forgot your password, click **Forgot your password?** below the Password 
 
 HDX creates your account. After you click **Next**, HDX opens the page "My Datasets". The header shows your initials, a bell icon and the button **Add data**. The left menu has the sections "Activity and Content" and "Account and Settings".
 
-![Screenshot of the My Datasets page after the account was created. The header shows a bell icon, the user's initials and the Add data button. The left menu lists My Datasets, My Organisations, My Activity Stream, HDX Connect Requests, API Tokens, Notifications Settings and Profile and Password.](add-image-link-here)
+![Screenshot of the My Datasets page after the account was created. The header shows a bell icon, the user's initials and the Add data button. The left menu lists My Datasets, My Organisations, My Activity Stream, HDX Connect Requests, API Tokens, Notifications Settings and Profile and Password.](https://github.com/appianingmk-hash/HDX-Beginner-Documentation/blob/48da40c1ff1ecb3312b7cba7940e896a27d3dd48/project_images/step%201Screenshot%202026-12-01%20at%2014.33.06.png)
 
 *Figure 7. The page "My Datasets" after the first log in.*
 
