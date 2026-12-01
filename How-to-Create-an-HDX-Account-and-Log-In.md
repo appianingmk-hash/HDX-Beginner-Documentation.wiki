@@ -62,7 +62,12 @@ You can search and download public data on HDX without an account. You need an a
 
     *Figure 5. The page "Verify your email address".*
 
-14. Open the email from HDX. Follow the instructions in the email to verify your email address. If you do not see the email, check your spam or junk folder.
+14. Open the email from **Humanitarian Data Exchange (HDX)**. Click **Verify email address** in the email. You must do this within 24 hours. If you do not see the email, check your spam or junk folder.
+
+    ![Screenshot of the email from Humanitarian Data Exchange (HDX). The email says that you must verify your email address within the next 24 hours. A marker 14 points to the blue button Verify email address.](https://github.com/appianingmk-hash/HDX-Beginner-Documentation/blob/d3a11eaee0a21e923675827e1123b9b425e0744f/project_images/Screenshot%202026-12-01%20at%2015.41.46.png)
+
+    *Figure 6. The verification email from HDX.*
+
 15. On the page that says that your HDX account has been created, click **Next**.
 
     ![Screenshot of the page that says that the HDX account has been created. All three steps, Personal details, Verify email and Account created, are marked as done. A marker 15 points to the Next button.](https://github.com/appianingmk-hash/HDX-Beginner-Documentation/blob/48da40c1ff1ecb3312b7cba7940e896a27d3dd48/project_images/step%201Screenshot%202026-12-01%20at%2013.09.25step%20.png)
