@@ -1,1 +1,60 @@
-Draft
+# How to Search for Data
+
+## Summary
+
+You can search HDX for datasets with keywords. You can then sort the results and use filters to narrow them. You do not need an account to search. This page shows you how to find the datasets you need.
+
+## Prerequisites
+
+- You have a web browser.
+- You know what data you need. For example, data about displaced people.
+
+## Steps
+
+1. Open the HDX home page at https://data.humdata.org.
+2. In the search bar, type your keywords in English. Use full words, not acronyms. For example, type "Internal Displacement Monitoring Centre", not "IDMC".
+
+   ![Screenshot of the HDX home page. A marker 1 points to the search bar in the center of the page.](https://github.com/appianingmk-hash/HDX-Beginner-Documentation/blob/ac855ecd0e0c9bac53352e68533bcc8c3b4c7d00/project_images/step1_how_to_find_dataset.png)
+
+   *Figure 1. The search bar on the HDX home page.*
+
+3. Click the magnifier icon in the search bar.
+
+   HDX opens the page "Datasets" with a list of datasets.
+
+4. Look at the results. Each result shows the organization, the dataset title, the location, the period of the data and the file format.
+
+   ![Screenshot of the Datasets page. Markers point to the organization, the dataset title, the location, the period of the data and the file format of one result.](https://raw.githubusercontent.com/appianingmk-hash/HDX-Beginner-Documentation/48373d77d45a360e80d00851a862a276d0017ba3/project_images/The_search_results_page.png)
+
+   *Figure 2. The search results on the Datasets page.*
+
+5. To change the order of the results, click **Sort by** at the top right of the list. Then click an option. The default is Relevance. The other options are Last Modified, Last Added, Name Ascending, Name Descending, Trending and Most Downloads.
+
+   ![Screenshot of the Datasets page with the Sort by menu open. A red box points to the Sort by menu and its seven options.](https://raw.githubusercontent.com/appianingmk-hash/HDX-Beginner-Documentation/58fcbf1aa43b40182abb1fbd4e31d7e464e5d85d/project_images/The_sort_options.png)
+
+   *Figure 3. The sort options.*
+
+6. To narrow the results, use the filters under **Filter by** in the left sidebar. Click a filter menu and choose a value. The filters are Location, Organisation, Format, Topics and Advanced filters.
+
+   ![Screenshot of the Datasets page. A marker 7 points to the filters Location, Organisation, Format, Topics and Advanced filters in the left sidebar.](add-image-link-here)
+
+   *Figure 4. The filters in the left sidebar.*
+
+7. Under **Show only**, choose **Actively maintained datasets** or **Archived datasets**. HDX selects **Actively maintained datasets** by default.
+8. Click the title of the dataset that you need. HDX opens the dataset page.
+
+For a list of the filters and sort options, see [[Search Filters and Sort Options]].
+
+## Result
+
+HDX shows a list of datasets that match your keywords and filters. You can open a dataset to see its details.
+
+## Example
+
+**You need datasets from the Internal Displacement Monitoring Centre.**
+
+1. You open the HDX home page.
+2. In the search bar, you type "Internal Displacement Monitoring Centre" and click the magnifier icon.
+3. HDX opens the page "Datasets". Each result shows the organization "Internal Displacement Monitoring Centre (IDMC)", a dataset title, a location, the period of the data and the file format CSV.
+4. You click **Sort by** and choose **Name Ascending**. HDX changes the order of the results.
+5. You click the dataset title "Vanuatu - Internal Displacements (New Displacements) – IDPs". HDX opens the dataset page.
