@@ -13,7 +13,7 @@ You can download the files of a dataset from its dataset page. You do not need a
 1. Open the dataset page of the dataset that you need.
 2. Scroll down to **Data and resources**. Find the resource that you need. Each resource shows its file format, its file name, a description and two buttons: **More information** and **Download**.
 
-   ![Screenshot of the dataset page "Bosnia and Herzegovina - Internal Displacements Updates (IDU)". A marker 2 points to the resource bih_idmc_idu_events.csv under Data and resources. A marker 3 points to the Download button.](add-image-link-here)
+   ![Screenshot of the dataset page "Bosnia and Herzegovina - Internal Displacements Updates (IDU)". A marker 2 points to the resource bih_idmc_idu_events.csv under Data and resources. A marker 3 points to the Download button.](https://github.com/appianingmk-hash/HDX-Beginner-Documentation/blob/a493b659837e0d6afc47abbb495bd2523784fd04/project_images/Bosnia_and_Herzegovina_Internal_Displacements.jpg)
 
    *Figure 1. A resource and the Download button on the dataset page.*
 
