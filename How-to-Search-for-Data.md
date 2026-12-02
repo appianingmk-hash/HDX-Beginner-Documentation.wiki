@@ -24,7 +24,7 @@ You can search HDX for datasets with keywords. You can then sort the results and
 
 4. Look at the results. Each result shows the organization, the dataset title, the location, the period of the data and the file format.
 
-   ![Screenshot of the Datasets page. Markers point to the organization, the dataset title, the location, the period of the data and the file format of one result.](https://raw.githubusercontent.com/appianingmk-hash/HDX-Beginner-Documentation/48373d77d45a360e80d00851a862a276d0017ba3/project_images/The_search_results_page.png)
+   ![Screenshot of the Datasets page. Markers point to the organization, the dataset title, the location, the period of the data and the file format of one result.](https://github.com/appianingmk-hash/HDX-Beginner-Documentation/blob/caea321f739180df3cd1b36e773837531c72f074/project_images/The_search_results_page.png)
 
    *Figure 2. The search results on the Datasets page.*
 
@@ -36,7 +36,7 @@ You can search HDX for datasets with keywords. You can then sort the results and
 
 6. To narrow the results, use the filters under **Filter by** in the left sidebar. Click a filter menu and choose a value. The filters are Location, Organisation, Format, Topics and Advanced filters.
 
-   ![Screenshot of the Datasets page. A marker 7 points to the filters Location, Organisation, Format, Topics and Advanced filters in the left sidebar.](add-image-link-here)
+   ![Screenshot of the Datasets page. A marker 7 points to the filters Location, Organisation, Format, Topics and Advanced filters in the left sidebar.](https://github.com/appianingmk-hash/HDX-Beginner-Documentation/blob/4366ae50728bbe76a69928ec0a498ebc0a8568df/project_images/The_filters_in_the_left_sidebar.png)
 
    *Figure 4. The filters in the left sidebar.*
 
@@ -46,8 +46,13 @@ You can search HDX for datasets with keywords. You can then sort the results and
 For a list of the filters and sort options, see [[Search Filters and Sort Options]].
 
 ## Result
+HDX opens the dataset page that you selected. The page shows the dataset title, a short description and the organization that published the data. It also shows the location, the expected update frequency, the time period and the source. Under "Data and resources", you see the files that you can download.
 
-HDX shows a list of datasets that match your keywords and filters. You can open a dataset to see its details.
+![Screenshot of the dataset page "Bosnia and Herzegovina - Internal Displacements Updates (IDU)". The page shows the description, the buttons Contact the contributor and Get Notified, and the fields Location, Expected update frequency, Time period and Source. Under Data and resources, one CSV file has the buttons More information and Download.](https://github.com/appianingmk-hash/HDX-Beginner-Documentation/blob/f88ecaf9d2f4c796e47d3910a1d160c18532c9b3/project_images/The_dataset_page_after_the_search.png)
+
+*Figure 5. The dataset page after the search.*
+
+
 
 ## Example
 
