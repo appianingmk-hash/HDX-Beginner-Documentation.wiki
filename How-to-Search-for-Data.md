@@ -48,18 +48,17 @@ For a list of the filters and sort options, see [[Search Filters and Sort Option
 ## Result
 HDX opens the dataset page that you selected. The page shows the dataset title, a short description and the organization that published the data. It also shows the location, the expected update frequency, the time period and the source. Under "Data and resources", you see the files that you can download.
 
-![Screenshot of the dataset page "Bosnia and Herzegovina - Internal Displacements Updates (IDU)". The page shows the description, the buttons Contact the contributor and Get Notified, and the fields Location, Expected update frequency, Time period and Source. Under Data and resources, one CSV file has the buttons More information and Download.](https://github.com/appianingmk-hash/HDX-Beginner-Documentation/blob/f88ecaf9d2f4c796e47d3910a1d160c18532c9b3/project_images/The_dataset_page_after_the_search.png)
+![Screenshot of the dataset page "Bosnia and Herzegovina - Internal Displacements Updates (IDU)". The page shows the description, the buttons Contact the contributor and Get Notified, and the fields Location, Expected update frequency, Time period and Source. Under Data and resources, one CSV file has the buttons More information and Download.](https://github.com/appianingmk-hash/HDX-Beginner-Documentation/blob/3ab740a8aa24a95b076b36481ee03652adecd8b7/project_images/The_dataset_page_after_the_search2.png)
 
 *Figure 5. The dataset page after the search.*
 
 
-
 ## Example
 
-**You need datasets from the Internal Displacement Monitoring Centre.**
+**You need datasets from the Internal Displacement Monitoring Centre about Bosnia and Herzegovina.**
 
 1. You open the HDX home page.
 2. In the search bar, you type "Internal Displacement Monitoring Centre" and click the magnifier icon.
-3. HDX opens the page "Datasets". Each result shows the organization "Internal Displacement Monitoring Centre (IDMC)", a dataset title, a location, the period of the data and the file format CSV.
-4. You click **Sort by** and choose **Name Ascending**. HDX changes the order of the results.
-5. You click the dataset title "Vanuatu - Internal Displacements (New Displacements) – IDPs". HDX opens the dataset page.
+3. HDX opens the page "Datasets". Each result shows the organization "Internal Displacement Monitoring Centre (IDMC)", a dataset title, a location, the period of the data and the file format.
+4. In the left sidebar, you click the filter **Location** and choose "Bosnia and Herzegovina".
+5. You click the dataset title "Bosnia and Herzegovina - Internal Displacements Updates (IDU)". HDX opens the dataset page.
