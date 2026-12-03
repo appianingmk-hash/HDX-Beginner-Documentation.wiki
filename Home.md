@@ -1,65 +1,42 @@
-# HDX Beginner Documentation
+# Welcome to the HDX Beginner Documentation
 
-Welcome! This guide helps you find and use data on the Humanitarian Data Exchange (HDX). HDX is a free website from UN OCHA. It shares humanitarian data from many organizations.
+This guide helps you to find and use data on the Humanitarian Data Exchange (HDX). HDX is an open platform for sharing humanitarian data. This guide is for people who use HDX for the first time.
 
-New here? Start with [[What Is HDX?]]
+## Start here
 
-## Find the right guide for you
+Read these two pages first. They explain the main ideas.
 
-### I want to find and download data
+- [What Is HDX?](https://github.com/appianingmk-hash/HDX-Beginner-Documentation/wiki/What-Is-HDX%3F)
+- [What Is a Dataset on HDX?](https://github.com/appianingmk-hash/HDX-Beginner-Documentation/wiki/What-Is-a-Dataset-on-HDX%3F)
 
-For anyone who wants to look for data and save it to a computer.
+## Do a task
 
-| I want to… | Start here |
+Follow these pages to do something on HDX. Each page has steps, a result and an example.
+
+| Page | What you do |
 |---|---|
-| Understand what a dataset is | [[What Is a Dataset on HDX?]] |
-| Create an account | [[How to Create an HDX Account and Log In]] |
-| Search for data | [[How to Search for Data]] |
-| Download a file | [[How to Download a Dataset]] |
-| Get data that is not open to everyone | [[How to Request By Request Data]] |
+| [[How to Create an HDX Account and Log In]] | Create an account and log in. |
+| [[How to Search for Data]] | Find datasets with keywords, filters and sort options. |
+| [[How to Download a Dataset]] | Download the files of a dataset. |
+| [[How to Request By Request Data]] | Ask a data contributor for access to a dataset that is by request. |
+| [[How to Contact a Dataset Contributor]] | Send a question or a comment to the data contributor. |
+| [[How to Get Notifications About a Dataset]] | Get an email when a dataset changes. |
 
-### I want to ask questions and stay informed
+## Look it up
 
-For users who want help with a dataset or want alerts about new data.
+Use these pages when you need to check a name or a meaning.
 
-| I want to… | Start here |
+| Page | What you find |
 |---|---|
-| Ask the data owner a question | [[How to Contact a Dataset Contributor]] |
-| Get an email when data changes | [[How to Get Notifications About a Dataset]] |
+| [[Dataset Page Elements and Metadata Fields]] | The parts of a dataset page and the metadata fields. |
+| [[HDX Data Licenses]] | The licenses on HDX and what each license allows. |
 
-### I want to look something up
+## API guide
 
-| I want to… | Start here |
-|---|---|
-| Understand each part of a dataset page | [[Dataset Page Elements and Metadata Fields]] |
-| Check the filters and sort options | [[Search Filters and Sort Options]] |
+You can also get HDX data with two API endpoints, `package_search` and `package_show`. The Swagger documentation explains them.
 
-### I want to use HDX data in my own tool
-
-For developers who want to read HDX data with the API.
-
-| I want to… | Start here |
-|---|---|
-| See the two API endpoints we documented | [Swagger project](ADD-LINK-HERE) |
-
-Use the menu on the right to see all topics.
-
-## How the pages are organized
-
-Each page answers one question.
-
-| Page type | Answers | Example |
-|---|---|---|
-| Concept | What is this? | [[What Is HDX?]] |
-| Task | How do I do this? | [[How to Search for Data]] |
-| Reference | What are the facts? | [[Search Filters and Sort Options]] |
+- [HDX API guide in Swagger](add-swagger-link-here)
 
 ## About this guide
 
-This guide is a documentation overhaul of the official [HDX Documentation](https://docs.humdata.org/). The original pages mix steps, definitions and lists on one page. I split the content into separate topics with step-by-step instructions and new screenshots.
-
-Project by Macwilliam Appianing, for the TCLoc course at the University of Strasbourg.
-
-## Project overview video
-
-[[Project Overview Video]]
+This guide is based on the Find section of the official [HDX documentation](https://docs.humdata.org). I rewrote it for beginners. I wrote it for a course project in the Technical Communication and Localization master's at the University of Strasbourg.
