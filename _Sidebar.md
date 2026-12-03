@@ -18,7 +18,7 @@
 
 ### Look it up
 - [[Dataset Page Elements and Metadata Fields]]
-- [[Search Filters and Sort Options]]
+- [[HDX Data Licenses]]
 
 ### API
 - Swagger project (add link later)
