@@ -21,4 +21,4 @@
 - [[HDX Data Licenses]]
 
 ### API
-- Swagger project (add link later)
+- [Swagger project](https://app.swaggerhub.com/apis/acemulti/hdx-dataset-api/1.0.0)
