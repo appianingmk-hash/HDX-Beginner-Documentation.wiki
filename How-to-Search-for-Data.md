@@ -43,8 +43,6 @@ You can search HDX for datasets with keywords. You can then sort the results and
 7. Under **Show only**, choose **Actively maintained datasets** or **Archived datasets**. HDX selects **Actively maintained datasets** by default.
 8. Click the title of the dataset that you need. HDX opens the dataset page.
 
-For a list of the filters and sort options, see [[Search Filters and Sort Options]].
-
 ## Result
 HDX opens the dataset page that you selected. The page shows the dataset title, a short description and the organization that published the data. It also shows the location, the expected update frequency, the time period and the source. Under "Data and resources", you see the files that you can download.
 
