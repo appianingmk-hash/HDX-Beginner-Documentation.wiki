@@ -22,4 +22,4 @@
 
 ### API
 - [[API Reference]]
-- [Swagger Documentation](https://app.swaggerhub.com/apis/acemulti/hdx-dataset-api/1.0.0)
+- [Swagger Documentation](https://app.swaggerhub.com/apis-docs/acemulti/hdx-dataset-api/1.0.0)
