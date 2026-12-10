@@ -1,5 +1,3 @@
-# What Is a Dataset on HDX?
-
 ## Summary
 
 A dataset is the main unit that describes data on HDX. This page explains what a dataset is, what a resource is, what metadata is, and how a dataset connects to an organization.
