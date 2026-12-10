@@ -86,4 +86,4 @@ The answers are in **JSON**. Each answer has a `success` field. The value is `tr
 
 You can send 60 requests per minute without a token.
 
-For all parameters, answers and examples, see the **[full API documentation on SwaggerHub](https://app.swaggerhub.com/apis/acemulti/hdx-dataset-api/1.0.0)**.
+For all parameters, answers and examples, see the **[full API documentation on SwaggerHub](https://app.swaggerhub.com/apis-docs/acemulti/hdx-dataset-api/1.0.0)**.
